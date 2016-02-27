@@ -1,0 +1,1 @@
+![Game flow](http://i.imgur.com/Kz6ReZd.jpg?1)
